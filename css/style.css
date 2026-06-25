@@ -1,0 +1,166 @@
+/* Style général */
+
+body {
+    background-image: url("../image/blur.jpg");
+    font-family: Arial, sans-serif;
+    background-color: #F2F2F2;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Conteneur principal avec largeur maximale de 800 px */
+
+#conteneur {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #CCCCCC;
+}
+
+/* En-tête */
+
+header {
+    background-image: url("../images/fond.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: #333333;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Menu de navigation */
+#menu-principal {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+}
+
+#menu-principal a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#menu-principal a:visited {
+    color: #ff0000;
+
+}
+
+#menu-principal a:hover {
+    color: #48ff00;
+}
+
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:visited {
+    color: #ff0000;
+
+}
+
+nav a:hover {
+    color: #48ff00;
+}
+
+a:hover {
+    color: #48ff00;
+}
+
+/* Contenu principal */
+
+main {
+    background-color: #FFFFFF;
+    padding: 20px;
+}
+
+/* Sections */
+h1 {
+    text-align: center;
+}
+
+.bloc {
+    border: 1px solid #CCCCCC;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Zone secondaire */
+
+.info {
+    background-color: #EEEEEE;
+    border: 1px solid #CCCCCC;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+main img {
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+main img:hover {
+  transform: scale(1.2);
+}
+
+/* Formulaire */
+
+input,
+textarea {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #999999;
+}
+
+input[type="submit"] {
+    width: auto;
+    background-color: #333333;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Pied de page */
+
+footer {
+    background-color: #333333;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+}
+
+/* CSS perso */
+.marque {
+    display: flex;
+    justify-content: space-around;
+}
+
+.logovoiture {
+    max-height: 100px;
+    height: auto;
+}
+
+
+.alogomarque {
+    text-decoration: none;
+}
+
+.minilogo {
+    max-height: 50px;
+    height: auto;
+}
+
+.imgvoiture {
+     display: flex;
+    justify-content: space-around;
+}
